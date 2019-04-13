@@ -1,12 +1,6 @@
 Welcome to the valaDevelop wiki!
 
 ```sh
-sudo apt-get install git gdb valac glade libxml2-utils gtksourceview-3.0-1 libwebkit2gtk-4.0-37 libjson-glib-1.0
-git clone https://github.com/wolfgangmauer/valaDevelop.git
-cd ./valaDevelop
-./valaDevelop
-```
-```sh
 Keyboard shortcuts fixed by now
 CTRL+SHIFT+F  -> Find in files
 SHIFT+TAB     -> Switch between opend sourcefiles
